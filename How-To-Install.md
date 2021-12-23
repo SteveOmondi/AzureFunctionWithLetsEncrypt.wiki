@@ -66,10 +66,10 @@ Now that our function is up and running, go to proxies on the function Apps left
 
 In the window that opens,
 1. Enter the Name of the proxy
-2. Under _Route template_ type **/.well-known/acme-challenge/{*restOfPath}**
+2. Under _Route template_ type */.well-known/acme-challenge/{*restOfPath}**
 3. Under _Allowed Http methods_, select GET and any other incase you need them
-4. Under _Backend Url_ pase the url that we copied in the above step. ensure to include the code and append an extra query-string called name receiving **restOfPath** as its value. i.e.
-   https://[function-app-name].azurewebsites.net/api/HttpTrigger1?code=[provided-function-code]&name={restOfPath}
+4. Under _Backend Url_ pase the url that we copied in the above step. ensure to include the code and append an extra query-string called **name** receiving **{restOfPath}** as its value. i.e.
+   https://**[function-app-name]**.azurewebsites.net/api/HttpTrigger1?code=**[provided-function-code]**&name={restOfPath}
 Be sure to replace [function-app-name] and [provided-function-code] with the correction values from your function app.
 
 Click Save and that's it. our function app is now ready to serve static files used by Let's Encrypt to validate our domains.
