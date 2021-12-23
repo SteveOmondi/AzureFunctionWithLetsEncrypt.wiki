@@ -80,8 +80,3 @@ I'll avoid repetition here as well as Simon J.K. Pederson already described this
 
 ## Install Let's Encrypt Site Extensions
 Simon also did a very clear explanation of the steps to [create](https://github.com/sjkp/letsencrypt-siteextension/wiki/How-to-install#install-the-lets-encrypt-site-extension) and [configure](https://github.com/sjkp/letsencrypt-siteextension/wiki/How-to-install#configure-the-site-extension) Let's Encrypt Extensions so am going to reference the same here.
-
-It was really exciting getting this to work and hence I created this extension document for Dev's with a similar challenge.
-Feel free to reach out to me incase of any challenges and I'll be glad to assist.
-
-Special Thanks to Simon J.K. Pederson for the work done on the initial document and hope you don't mind this revision to it.
