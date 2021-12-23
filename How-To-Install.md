@@ -18,7 +18,8 @@ Now the site extension which we'll add later on in this document Adds some stati
 
 ### Creating a JavaScript Function
 Open the function app you just created and click on Functions and click on Create.
-![create function](https://github.com/SteveOmondi/AzureFunctionWithLetsEncrypt/upload/main/Lets-encrypt-create-function.JPG)
+![create function](https://github.com/SteveOmondi/AzureFunctionWithLetsEncrypt/blob/main/Lets-encrypt-create-function.JPG)
+
 under development environment choose Develope in Portal for now.
 for the template select HTTP trigger and click Create.
 once the function is created (Default name HttpTrigger1), Click on it and on the left side menu select Code + Test. This will open a code editor window with an index.js file open.
@@ -61,7 +62,8 @@ Since this endpoint is served as **base_url/api/httptrigger1**. the next step wi
 Save the function and click on Get Function URL to get the url we wil be consuming in our proxy
 ### Creating the Proxy
 Now that our function is up and running, go to proxies on the function Apps left menu and click Add.
-![create proxy](https://github.com/SteveOmondi/AzureFunctionWithLetsEncrypt/upload/main/Lets-encrypt-create-proxy.JPG)
+![create proxy](https://github.com/SteveOmondi/AzureFunctionWithLetsEncrypt/blob/main/Lets-encrypt-create-proxy.JPG)
+
 In the window that opens,
 1. Enter the Name of the proxy
 2. Under _Route template_ type **/.well-known/acme-challenge/{*restOfPath}**
